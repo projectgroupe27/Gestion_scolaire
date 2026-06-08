@@ -1,0 +1,175 @@
+
+/* ── Fil d'Ariane ────────────────────────────────────────── */
+.breadcrumb-steps {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 24px;
+    flex-wrap: wrap;
+}
+
+.step {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: #475569;
+    background: #1e293b;
+    border: 1px solid rgba(255,255,255,0.06);
+    text-decoration: none;
+    transition: all 0.2s;
+}
+
+.step.active {
+    background: rgba(99,102,241,0.15);
+    color: #818cf8;
+    border-color: rgba(99,102,241,0.3);
+}
+
+.step.done {
+    background: rgba(16,185,129,0.1);
+    color: #34d399;
+    border-color: rgba(16,185,129,0.2);
+}
+
+.step.done:hover {
+    background: rgba(16,185,129,0.2);
+}
+
+.step-sep { color: #334155; font-size: 0.75rem; }
+
+/* ── Grille de choix ─────────────────────────────────────── */
+.choice-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+    gap: 16px;
+}
+
+.choice-card {
+    background: #1e293b;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 18px 20px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    text-decoration: none;
+    transition: all 0.2s;
+    cursor: pointer;
+}
+
+.choice-card:hover {
+    border-color: rgba(99,102,241,0.3);
+    background: rgba(99,102,241,0.08);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 24px rgba(0,0,0,0.2);
+}
+
+.choice-icon {
+    width: 48px; height: 48px;
+    border-radius: 12px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.2rem;
+    flex-shrink: 0;
+}
+
+.choice-info { flex: 1; }
+
+.choice-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: #e2e8f0;
+    margin-bottom: 4px;
+    line-height: 1.4;
+}
+
+.choice-sub {
+    font-size: 0.78rem;
+    color: #64748b;
+    margin-bottom: 6px;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    flex-wrap: wrap;
+}
+
+.choice-count {
+    font-size: 0.75rem;
+    color: #475569;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.choice-count i { color: #6366f1; }
+
+.choice-arrow {
+    color: #334155;
+    font-size: 1rem;
+    transition: transform 0.2s;
+}
+
+.choice-card:hover .choice-arrow {
+    transform: translateX(4px);
+    color: #818cf8;
+}
+
+/* ── Header saisie ───────────────────────────────────────── */
+.saisie-header {
+    padding: 16px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 1px solid rgba(255,255,255,0.05);
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+/* ── Input note ──────────────────────────────────────────── */
+.note-input {
+    width: 100px;
+    text-align: center;
+    background: #0f172a !important;
+    border: 1px solid rgba(255,255,255,0.1) !important;
+    border-radius: 8px !important;
+    color: #e2e8f0 !important;
+    padding: 6px 10px !important;
+    font-size: 0.9rem !important;
+    font-weight: 600;
+    transition: border-color 0.2s, color 0.2s;
+}
+
+.note-input:focus {
+    border-color: #6366f1 !important;
+    box-shadow: 0 0 0 3px rgba(99,102,241,0.15) !important;
+    outline: none !important;
+}
+
+.note-input::placeholder { color: #334155 !important; }
+
+/* ── Note couleurs ───────────────────────────────────────── */
+.note-ok   { color: #34d399; font-weight: 600; }
+.note-fail { color: #f87171; font-weight: 600; }
+
+/* ── Rows ────────────────────────────────────────────────── */
+.row-success td { background: rgba(16,185,129,0.03) !important; }
+
+/* ── Footer saisie ───────────────────────────────────────── */
+.saisie-footer {
+    padding: 16px 20px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    border-top: 1px solid rgba(255,255,255,0.05);
+    background: rgba(15,23,42,0.5);
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .choice-grid  { grid-template-columns: 1fr; }
+    .saisie-header { flex-direction: column; align-items: flex-start; }
+    .note-input   { width: 80px; }
+}

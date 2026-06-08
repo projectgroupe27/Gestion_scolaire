@@ -1,0 +1,181 @@
+/* ═══════════════════════════════════════════════════════════
+   cursus.css — Page Mon cursus académique
+   ═══════════════════════════════════════════════════════════ */
+
+/* ── Résumé crédits ──────────────────────────────────────── */
+.credits-summary {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 32px;
+}
+
+.credit-card {
+    background: #1e293b;
+    border-radius: 14px;
+    border: 1px solid rgba(255,255,255,0.06);
+    padding: 16px 20px;
+    min-width: 180px;
+    flex: 1;
+}
+
+.credit-card.credit-total {
+    background: rgba(99,102,241,0.1);
+    border-color: rgba(99,102,241,0.2);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.credit-label {
+    font-size: 0.78rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    color: #6366f1;
+    margin-bottom: 6px;
+}
+
+.credit-filiere {
+    font-size: 0.85rem;
+    color: #e2e8f0;
+    font-weight: 500;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.credit-niveau {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 6px;
+    margin-bottom: 8px;
+}
+
+.credit-count {
+    font-size: 0.82rem;
+    color: #64748b;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.credit-count i { color: #fbbf24; }
+
+/* ── Section par année ───────────────────────────────────── */
+.annee-section {
+    margin-bottom: 32px;
+    border-radius: 16px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.06);
+}
+
+.annee-header {
+    background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px;
+    border-bottom: 1px solid rgba(99,102,241,0.2);
+}
+
+.annee-info {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.annee-badge {
+    background: rgba(99,102,241,0.2);
+    color: #818cf8;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 0.82rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+}
+
+.annee-filiere {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #e2e8f0;
+}
+
+.annee-moyenne {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 2px;
+}
+
+.moyenne-label {
+    font-size: 0.72rem;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.moyenne-value {
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.text-success { color: #34d399 !important; }
+.text-danger  { color: #f87171 !important; }
+
+/* ── Pas de notes ────────────────────────────────────────── */
+.no-notes {
+    padding: 32px;
+    text-align: center;
+    color: #475569;
+    font-size: 0.88rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background: #1e293b;
+}
+
+.no-notes i { font-size: 1.2rem; color: #fbbf24; }
+
+/* ── Tableau notes ───────────────────────────────────────── */
+.row-success td { background: rgba(16,185,129,0.03) !important; }
+.row-fail td    { background: rgba(239,68,68,0.03) !important; }
+
+.matiere-nom  { font-weight: 500; color: #e2e8f0; font-size: 0.88rem; }
+.matiere-code { font-size: 0.72rem; color: #475569; margin-top: 2px; }
+
+/* Notes */
+.note-ok   { color: #34d399; font-weight: 600; }
+.note-fail { color: #f87171; font-weight: 600; }
+
+.note-finale {
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+.appreciation {
+    font-size: 0.78rem;
+    color: #94a3b8;
+    font-style: italic;
+}
+
+/* Footer tableau */
+.tfoot-row td {
+    background: rgba(99,102,241,0.05) !important;
+    border-top: 2px solid rgba(99,102,241,0.15) !important;
+    padding: 14px 16px !important;
+}
+
+/* ── Responsive ──────────────────────────────────────────── */
+@media (max-width: 768px) {
+    .credits-summary  { flex-direction: column; }
+    .annee-header     { flex-direction: column; align-items: flex-start; }
+    .annee-moyenne    { align-items: flex-start; }
+    .table-responsive { font-size: 0.8rem; }
+}

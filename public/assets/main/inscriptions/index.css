@@ -1,0 +1,14 @@
+.badge-statut-actif     { background: #d1fae5; color: #065f46; }
+    .badge-statut-inactif   { background: #fee2e2; color: #991b1b; }
+    .badge-statut-diplome   { background: #dbeafe; color: #1e40af; }
+    .badge-statut-suspendu  { background: #fef9c3; color: #854d0e; }
+    .table-hover tbody tr:hover { background: #fef2f2; cursor: pointer; }
+    .filter-card {
+        background: #fff; border: 1px solid #e5e7eb;
+        border-radius: 12px; box-shadow: 0 1px 4px rgba(0,0,0,0.05);
+    }
+    .btn-action {
+        width: 32px; height: 32px; padding: 0;
+        display: inline-flex; align-items: center; justify-content: center;
+        border-radius: 8px;
+    }

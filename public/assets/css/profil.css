@@ -1,0 +1,95 @@
+
+        .param-section {
+            background: #1e293b;
+            border: 1px solid rgba(99,102,241,0.15);
+            border-radius: 16px;
+            padding: 28px;
+            margin-bottom: 24px;
+        }
+        .param-section-title {
+            color: #e2e8f0;
+            font-size: 1rem;
+            font-weight: 600;
+            margin-bottom: 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid rgba(99,102,241,0.15);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+        .param-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 20px;
+        }
+        .param-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+        .param-group label {
+            color: #94a3b8;
+            font-size: 0.85rem;
+        }
+        .param-group input,
+        .param-group select {
+            background: #0f172a;
+            border: 1px solid rgba(99,102,241,0.3);
+            border-radius: 8px;
+            color: #e2e8f0;
+            padding: 10px 14px;
+            font-size: 0.9rem;
+            width: 100%;
+        }
+        .param-group input:focus,
+        .param-group select:focus {
+            outline: none;
+            border-color: #6366f1;
+        }
+        .param-group input[disabled] {
+            opacity: 0.5;
+            cursor: not-allowed;
+        }
+        .avatar-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 20px;
+            margin-bottom: 24px;
+        }
+        .avatar-large {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 2px solid rgba(99,102,241,0.4);
+        }
+        .avatar-initiales {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #6366f1, #8b5cf6);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #fff;
+            border: 2px solid rgba(99,102,241,0.4);
+        }
+        .password-toggle {
+            position: relative;
+        }
+        .password-toggle input {
+            padding-right: 44px;
+        }
+        .password-toggle button {
+            position: absolute;
+            right: 12px;
+            top: 50%;
+            transform: translateY(-50%);
+            background: none;
+            border: none;
+            color: #64748b;
+            cursor: pointer;
+            font-size: 1rem;
+        }
